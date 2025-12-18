@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = parseInt(prompt("Enter number: "));
+        let count = 0;
+        let og = n;
+
+        while(og!=0){
+            x = og % 10;
+            og = Math.floor(og/10);
+            count++;
+        }
+        let sum = 0;
+        let y = n;
+        while(y!=0){
+            k = y % 10;
+            sum = sum + Math.pow(k,count);
+            y = Math.floor(y/10);
+        }
+        if(n == sum){
+            document.write("Armstrong Number");
+        }
+        else{
+            document.write("Not Armstrong");
+        }
+    </script>
+</body>
+</html>

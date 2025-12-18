@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a = 10;
+        function demo(){
+            a = 20;
+            console.log("var : Inside function",a);
+        }
+        demo();
+        console.log("var : Outside function",a);
+
+        let b = 10;
+        function demo1(){
+            let                     b = 20;
+            console.log("let : Inside function",b);
+        }
+        demo1();
+        console.log("let : Outside function",b);
+
+        const c = 10;
+        function demoe(){
+            const c = 20;
+            console.log("const : Inside function",c);
+        }
+        demoe();
+        console.log("const : Outside function",c);
+    </script>
+</body>
+</html>

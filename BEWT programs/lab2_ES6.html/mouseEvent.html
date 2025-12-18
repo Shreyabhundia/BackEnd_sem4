@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="click(event)">Onclick</button>
+    <button onmousedown="mDown(event)">Mouse Down</button>
+    <button onmouseenter="mEnter(event)">mouse Enter</button>
+    <button onmouseleave="mleave(event)">mouse Leave</button>
+    <button onmousemove="mMove(event)">mouse Move</button>
+    <button onmouseover="mOver(event)">mouse Over</button>
+    <button onmouseup="mUp(event)">mouse Up</button>
+
+    <script>
+        function click(e){
+            console.log(e.type)
+        }
+        function mDown(e){
+            console.log(e.type)
+        }
+        function mEnter(e){
+            console.log(e.type)
+        }
+        function mleave(e){
+            console.log(e.type)
+        }
+        function mMove(e){
+            console.log(e.type)
+        }
+        function mOver(e){
+            console.log(e.type)
+        }
+        function mUp(e){
+            console.log(e.type)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function print(name,callBack){
+            let a = 45;
+            callBack(name,a);
+        }
+        function greet(name,a){
+            console.log("Hello "+name+" "+a);
+        }
+        print("shreya",greet);
+    </script>
+</body>
+</html>

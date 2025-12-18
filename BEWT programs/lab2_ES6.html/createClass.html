@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student{
+            constructor(name,rollNo){
+                this.name = name;
+                this.rollNo = rollNo;
+            }
+
+            displayInfo(){
+                console.log("name: ",this.name);
+                console.log("rollNo: ",this.rollNo);
+            }
+
+        }
+
+        const stu = new Student("Shreya",101);
+        stu.displayInfo();
+    </script>
+</body>
+</html>
